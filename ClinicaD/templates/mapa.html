@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="mb-0"><i class="fas fa-map-marker-alt me-2"></i> Localização da Clínica</h3>
+                </div>
+                <div class="card-body p-0">
+                    <div class="map-container" style="height: 500px;">
+                        {{ mapa_html | safe }}
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="mb-0"><i class="fas fa-info-circle me-2"></i> Informações</h5>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-map-marker-alt text-primary me-3" style="font-size: 1.5rem;"></i>
+                                <div>
+                                    <h6 class="mb-0">Endereço</h6>
+                                    <p class="mb-0">Praça da República, 123<br>4000-000 Porto</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="list-group-item">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-clock text-primary me-3" style="font-size: 1.5rem;"></i>
+                                <div>
+                                    <h6 class="mb-0">Horário</h6>
+                                    <p class="mb-0">Seg-Sex: 8h00 - 20h00<br>Sábado: 9h00 - 14h00</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="list-group-item">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-phone-alt text-primary me-3" style="font-size: 1.5rem;"></i>
+                                <div>
+                                    <h6 class="mb-0">Telefone</h6>
+                                    <p class="mb-0">+351 222 333 444</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="list-group-item">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-envelope text-primary me-3" style="font-size: 1.5rem;"></i>
+                                <div>
+                                    <h6 class="mb-0">E-mail</h6>
+                                    <p class="mb-0">info@clinicadigital.pt</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="mb-0"><i class="fas fa-directions me-2"></i> Como Chegar</h5>
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li class="mb-2"><i class="fas fa-bus me-2 text-primary"></i> Autocarros: 200, 201, 207, 303</li>
+                        <li class="mb-2"><i class="fas fa-subway me-2 text-primary"></i> Metro: Linha D (Estação Trindade)</li>
+                        <li><i class="fas fa-parking me-2 text-primary"></i> Estacionamento: Parque da Trindade</li>
+                    </ul>
+                    <div class="text-center mt-3">
+                        <button class="btn btn-outline-primary">
+                            <i class="fas fa-download me-2"></i> Descarregar Mapa
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

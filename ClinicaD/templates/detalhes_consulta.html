@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+    
+    <h2>Detalhes da Consulta</h2>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <p><strong>Data:</strong> {{ consulta.data }}</p>
+                <p><strong>Horário:</strong> {{ consulta.hora_inicio }} - {{ consulta.hora_fim }}</p>
+                <p><strong>Médico:</strong> {{ consulta.medico_nome }}</p>
+                <p><strong>Paciente:</strong> {{ consulta.paciente_nome }}</p>
+                <a href="{{ url_for('ver_consultas') }}" class="btn btn-secondary">Voltar às Consultas</a>
+            </div>
+        </div>
+    </div>
+{% endblock %}
